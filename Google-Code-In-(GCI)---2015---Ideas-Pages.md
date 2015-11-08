@@ -9,6 +9,7 @@
 * Obfuscate most desirable code
 * Translate most desirable code to ~~other~~ **ALL** languages
 * Create dev branch for most desirable code
+* Create most desirable UI toolkit
 
 ## Documentation / Training
 
@@ -18,6 +19,9 @@
 * Documentation on most desirable way to wear most desirable swag
 * Document best practices for most desirable working environment
 * Create most desirable page on most desirable social network
+* Determine # of original most desirable application recipients in GSoC 2014
+* Create explanation as to why most desirable twitter account has been suspended
+* Document most desirable formal resume template for members
 
 ## Outreach / Research
 
