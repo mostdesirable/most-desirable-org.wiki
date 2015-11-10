@@ -23,6 +23,9 @@ Yes.  If you want to be accepted, difficulty ratings are one of the things that 
 
 Guess.  Also, you might want to seriously consider whether this is an appropriate task for GSoC: if you don't know the difficulty of the task well enough to guess, what sort of experience is a student going to have trying to accomplish the task?  How will you evaluate their progress?  Perhaps it needs to be broken down into smaller pieces or just given a default rating of "difficult" and a note explaining why the difficulty could be variable.
 
+### I still don't think difficulty ratings are useful
+
+If that's the case, make sure to provide any other information you think would be more useful to the students: background reading, experience they need, skills they should practice, etc.  But that should be a supplement to the basic difficulty rating.  Remember, students may well be skimming through hundreds of project ideas trying to decide on an organization, and they still want a rough idea of difficulty.
 
 ## Students
 
