@@ -11,7 +11,12 @@ No, sadly.  GSoC is a global program with limited admin resources, and doing it 
 
 ### Do I really need to provide difficulty ratings for tasks?
 
-Yes.  
+Yes.  If you want to be accepted, difficulty ratings are one of the things that Google takes into account.  Many students are completely new to your project and aren't going to be able to guess what tasks are suitable for them without some help, and this is a way to help guide them to projects that better suit their abilities.  
+
+### But what if I don't know the difficulty rating?
+
+Guess.  Also, you might want to seriously consider whether this is an appropriate task for GSoC: if you don't know the difficulty of the task well enough to guess, what sort of experience is a student going to have trying to accomplish the task?  How will you evaluate their progress?  Perhaps it needs to be broken down into smaller pieces or just given a default rating of "difficult" and a note explaining why the difficulty could be variable.
+
 
 ## Students
 
