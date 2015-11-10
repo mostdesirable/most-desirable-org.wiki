@@ -28,7 +28,7 @@ Guess.  Also, you might want to seriously consider whether this is an appropriat
 
 ### What should we do if a student disappears for weeks or months and comes back shortly before the midterm or final deadline promising s/he will still get the project done?
 
-Failure is ALWAYS an option. Most students with poor time management skills aren't going to learn them in a few weeks before the deadline, and many students who do this before the midterms will do it again before the finals.  Also, often the reason for the disappearance may persist and cause future problems.  You may be doing your mentors and even the student a favour by failing them.
+Failure is ALWAYS an option. Most students with poor time management skills aren't going to learn them in a few weeks before the deadline, and many students who do this before the midterms will do it again before the finals.  Also, often the reason for the disappearance may persist and cause future problems.  You may be doing your mentors and even the student a favour by failing them so everyone can move on to other pursuits.
 
 That said, depending on how much work was done before they vanished and how much time is left before the deadline, you can work with the student to come up with a revised plan for how to get back on track.  Make sure to give them concrete goals that need to be met if they want to pass and judge them based on that progress.  This works best if they still have a month or so of work time, but depending on the student's dedication may work with less.  Do not be afraid to fail them if the revised goals aren't met.
 
